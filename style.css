@@ -1,0 +1,129 @@
+body {
+  margin: auto;
+  background-color: rgb(226, 226, 226);
+}
+
+#creat {
+  width: 536px;
+  margin: auto;
+  margin-top: 70px;
+  overflow: hidden;
+  display: flex;
+  border-radius: 12px;
+  background-color: #e6e6e6;
+  box-shadow: 0px 0px 8px 1px #929292;
+}
+
+.div1 {
+  width: 281px;
+  padding: 26px;
+  height: 100%;
+}
+
+.img2 {
+  width: 100%;
+  max-width: 263px;
+  height: 362px;
+  border-radius: 0px 13px 13px 0px;
+}
+.img1 {
+  margin-left: 29px;
+  width: 26px;
+  margin-top: -12px;
+  border: 5px solid #ffffff;
+  border-radius: 100%;
+  transition: 0.5s;
+  box-shadow: 0px 0px 6px 0px #848484;
+}
+.img1:hover {
+  border: 1px solid;
+}
+
+.btn2 {
+  background-color: #a62a2a;
+  color: #ffffff;
+  width: 100%;
+  border: none;
+  border-radius: 3px;
+  box-shadow: 0px 0px 3px 0px #7e7e7e;
+  padding: 7px;
+  font-size: 12px;
+  transition: 0.3s;
+  font-family: sans-serif;
+}
+.btn2:hover {
+  color: #ffffff;
+  background-color: #d23d3d;
+}
+.p1 {
+  margin-bottom: 5px;
+  font-size: 12px;
+  margin-top: 16px;
+  font-family: sans-serif;
+}
+.p2 {
+  font-size: 11px;
+  font-family: sans-serif;
+}
+input {
+  border: none;
+  padding: 10px;
+  height: 33px;
+  width: 100%;
+  box-shadow: 0px 0px 4px 0px #7e7e7e;
+}
+input:hover {
+  border: 2px solid #c65020;
+}
+#nam,
+#pas,
+#ema {
+  font-size: 12px;
+  margin-bottom: -7px;
+}
+span {
+  font-size: 8px;
+  color: red;
+}
+.name,
+.email,
+.password {
+  height: 50px;
+}
+
+@media screen and (max-width: 600px) {
+  #creat {
+    width: 90%;
+    max-width: 400px;
+    height: auto;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column-reverse;
+    overflow: hidden;
+  }
+
+  .img2 {
+    width: 100%;
+    max-width: 100%;
+    height: 160px;
+    object-fit: cover;
+    padding: 0;
+    border-radius: 12px 12px 0 0;
+  }
+
+  .div1 {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  input {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .img1 {
+    margin-left: 20px;
+  }
+}
